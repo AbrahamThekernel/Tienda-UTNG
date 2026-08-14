@@ -1,0 +1,22 @@
+# Java
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Maven
+target/
+
+# Configuración local y credenciales
+*.properties
+*.env
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
